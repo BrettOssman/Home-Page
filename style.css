@@ -400,3 +400,11 @@ a:hover {
     font-size: 0.95rem;
   }
 }
+
+.collection-card-content .collection-action,
+.print-card .card-content a {
+    color: #0645ad;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}

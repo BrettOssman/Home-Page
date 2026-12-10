@@ -118,7 +118,7 @@
               </p>
               <a href="https://fineartamerica.com/featured/quiet-passage-lanis-ossman.html" target="_blank"
                 rel="noopener noreferrer">
-                View Print
+                View Purchase Options
               </a>
             </div>
           </article>
@@ -135,7 +135,7 @@
               </p>
               <a href="https://fineartamerica.com/featured/quiet-profile-lanis-ossman.html" target="_blank"
                 rel="noopener noreferrer">
-                View Print
+                View Purchase Options
               </a>
             </div>
           </article>
@@ -150,7 +150,7 @@
               <p>Sunrise, silhouette, and quiet coastal atmosphere.</p>
               <a href="https://fineartamerica.com/featured/fishing-at-first-light-lanis-ossman.html" target="_blank"
                 rel="noopener noreferrer">
-                View Print
+                View Purchase Options
               </a>
             </div>
           </article>
@@ -165,7 +165,7 @@
               <p>A soft wetland scene built around morning atmosphere.</p>
               <a href="https://fineartamerica.com/featured/misty-gathering-lanis-ossman.html" target="_blank"
                 rel="noopener noreferrer">
-                View Print
+                View Purchase Options
               </a>
             </div>
           </article>
@@ -176,8 +176,8 @@
     <section id="collections" class="section section-muted">
       <div class="container">
         <div class="section-heading">
-          <p class="eyebrow">Explore Collections</p>
-          <h2>Browse by Theme</h2>
+          <p class="eyebrow">Explore the Gallery</p>
+          <h2>Browse Collections</h2>
         </div>
         <div id="collection-grid" class="collection-grid">
           <p>Loading collections...</p>
@@ -249,13 +249,14 @@
           card.rel = "noopener noreferrer";
 
           card.innerHTML = `
-          <img src="${collection.image}" alt="${collection.alt || collection.title}" />
-          <div class="collection-card-content">
-            <h3>${collection.title}</h3>
-            <p>${collection.description}</p>
-            <span>${collection.count} images</span>
-          </div>
-        `;
+            <img src="${collection.image}" alt="${collection.alt || collection.title}" />
+            <div class="collection-card-content">
+              <h3>${collection.title}</h3>
+              <p>${collection.description}</p>
+              <span>${collection.count} images</span>
+              <div class="collection-action">View Collection →</div>
+            </div>
+          `;
 
           grid.appendChild(card);
         });
